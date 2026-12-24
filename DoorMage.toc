@@ -1,0 +1,23 @@
+## Interface: 16001
+## Title: DoorMage
+## Notes: Order a mage to your door: portals, water, food and Arcane Intellect in one order.
+## Version: 0.3.0
+## SavedVariables: DoorMageDB
+## IconTexture: Interface\AddOns\DoorMage\Media\icon.tga
+## Category: Social
+## AddonCompartmentFunc: DoorMage_OnCompartmentClick
+
+Data.lua
+Core.lua
+Skin.lua
+Toast.lua
+Net.lua
+Parser.lua
+Orders.lua
+Jobs.lua
+Bar.lua
+UI.lua
+PageOrder.lua
+PageWork.lua
+PageSettings.lua
+Minimap.lua
